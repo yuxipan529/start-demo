@@ -1,0 +1,28 @@
+{
+  "name": "starpal",
+  "displayName": "StarPal - 星星人桌宠",
+  "description": "一只陪你写代码的星星人 ⭐",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "starpal.show",
+        "title": "StarPal: 召唤星星人 ⭐"
+      },
+      {
+        "command": "starpal.hide",
+        "title": "StarPal: 隐藏星星人"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package --no-dependencies"
+  },
+  "license": "MIT"
+}
